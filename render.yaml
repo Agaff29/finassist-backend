@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: finassist-backend
+    env: python
+    region: singapore  # or nearest to India
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app"
+
